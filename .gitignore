@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Build
+build/
+dist/
+
+# Env
+.env
+
+# AI model
+*.h5
+*.pt
+*.pth
+*.onnx
