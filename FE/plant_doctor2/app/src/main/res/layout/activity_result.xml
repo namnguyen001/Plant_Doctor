@@ -10,6 +10,28 @@
         android:layout_height="wrap_content"
         android:padding="16dp">
 
+        <!-- Scanned Image -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardImage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/ivScannedImage"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:contentDescription="Ảnh đã quét"
+                android:src="@drawable/ic_plant_logo" />
+
+        </com.google.android.material.card.MaterialCardView>
+
         <!-- Disease Name Card -->
         <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardDisease"
@@ -20,7 +42,7 @@
             app:cardElevation="4dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent">
+            app:layout_constraintTop_toBottomOf="@+id/cardImage">
 
             <LinearLayout
                 android:layout_width="match_parent"

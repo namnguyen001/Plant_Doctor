@@ -23,20 +23,30 @@
             android:padding="32dp"
             android:gravity="center">
 
-            <!-- Icon -->
-            <ImageView
-                android:layout_width="120dp"
-                android:layout_height="120dp"
-                android:src="@drawable/ic_plant_logo"
-                android:contentDescription="@string/app_name"
-                app:tint="@color/primary" />
+            <!-- Scanned Image -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="#14000000">
+
+                <ImageView
+                    android:id="@+id/ivScannedImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Ảnh đã quét" />
+
+            </com.google.android.material.card.MaterialCardView>
 
             <!-- Status Text -->
             <TextView
                 android:id="@+id/tvTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
+                android:layout_marginTop="20dp"
                 android:text="@string/healthy_plant"
                 android:textSize="28sp"
                 android:textStyle="bold"
